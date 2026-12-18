@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+build/
+dist/
+*.spec
+favoritos.json
+historico.json
+historico.jsonl
+player_config.json
+player_pro_config.json
+player_v2_config.json
+player_v3_config.json
+relatorio_biblioteca.txt
+*.log
